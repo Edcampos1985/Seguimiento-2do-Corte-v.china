@@ -1,7 +1,7 @@
 {
   "version": "4.5",
   "aplicacion": "施工进度控制 - 切缝与填缝",
-  "fechaGuardado": "2026-11-28T18:32:49.799Z",
+  "fechaGuardado": "2026-11-29T12:03:17.178Z",
   "obra": {
     "nombre": "Oruro-Challapata",
     "progIniGlobal": "235+266",
@@ -727,24 +727,24 @@
     },
     {
       "num": 30,
-      "progIni": 252621,
-      "progFin": 252871,
-      "dist": 250,
+      "progIni": 252807,
+      "progFin": 253005,
+      "dist": 198,
       "sellador": "第二刀 [未标记]",
       "losaTipo": "B型板 [8.5米]",
       "ancho": 8.5,
       "via": "COMPLETA",
       "obs": "PC",
       "fecha": "2026-11-28",
-      "longTransv": 714,
-      "longLong": 750,
-      "longTotal": 1464,
+      "longTransv": 561,
+      "longLong": 594,
+      "longTotal": 1155,
       "nTransv": 3,
       "nLong": 3,
       "monto": 0,
       "m3": 0,
       "litros": 0,
-      "longAcum": 49556.1,
+      "longAcum": 49247.1,
       "montoAcum": 0
     }
   ]
