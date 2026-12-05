@@ -1,7 +1,7 @@
 {
   "version": "4.5",
   "aplicacion": "施工进度控制 - 切缝与填缝",
-  "fechaGuardado": "2026-12-03T12:13:44.118Z",
+  "fechaGuardado": "2026-12-05T19:23:06.296Z",
   "obra": {
     "nombre": "Oruro-Challapata",
     "progIniGlobal": "235+266",
@@ -812,6 +812,5 @@
       "litros": 0,
       "longAcum": 53525.1,
       "montoAcum": 0
-    }
-  ]
-}
+    },
+    
