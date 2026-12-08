@@ -879,4 +879,49 @@
       "longAcum": 57665.1,
       "montoAcum": 0
     },
-    
+    {
+      "num": 37,
+      "progIni": 254248,
+      "progFin": 254548,
+      "dist": 300,
+      "sellador": "第二刀 [未标记]",
+      "losaTipo": "B型板 [8.5米]",
+      "ancho": 8.5,
+      "via": "COMPLETA",
+      "obs": "PC",
+      "fecha": "2026-12-07",
+      "longTransv": 867,
+      "longLong": 900,
+      "longTotal": 1767,
+      "nTransv": 3,
+      "nLong": 3,
+      "monto": 0,
+      "m3": 0,
+      "litros": 0,
+      "longAcum": 59432.1,
+      "montoAcum": 0
+    },
+    {
+      "num": 38,
+      "progIni": 254548,
+      "progFin": 254817,
+      "dist": 269,
+      "sellador": "第二刀 [未标记]",
+      "losaTipo": "B型板 [8.5米]",
+      "ancho": 8.5,
+      "via": "COMPLETA",
+      "obs": "PC",
+      "fecha": "2026-12-08",
+      "longTransv": 765,
+      "longLong": 807,
+      "longTotal": 1572,
+      "nTransv": 3,
+      "nLong": 3,
+      "monto": 0,
+      "m3": 0,
+      "litros": 0,
+      "longAcum": 61004.1,
+      "montoAcum": 0
+    }
+  ]
+}
